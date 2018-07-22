@@ -2,19 +2,12 @@
 
 ## Description
 
-**TODO:** Fill in this part with a description of the work you did this week:
-tasks you did, important design decisions you made, changes to previous
-decisions, questions that you discovered while working, a feature you finished,
-etc. Include images (e.g., a sketch of the design or a screenshot of a running
-program), links to code in your GitHub repo, and any other resources that you
-think will help clearly convey your design process.
+This project is to change a text file in a more natural language and change it into an ics file. Currently, I am able to change a line in a specific format, and what I am working on now is to expand on the flexibility of the language, and adding more features like repeat into the program. 
 
 ## Questions for you to answer
 
-**What is the most important issue for your project? For example, what design decision do
-you need to make, or what implementation issue are you trying to solve?**
+Right now, I am focused on how to implement the repeat system as it is a very complicated issue. I will need to first pick on a syntax to go with first and try to make it so the program will be able to read the repeated file. 
 
-**What questions do you have for your critique partner? What feedback can they
-give you that would help you the most?**
+If you are posing as a normal student using a digital calendar, what would be some things you would like or be implemented into the calendar. Also, how will you describe the time of an event happening? 
 
-**How much time did you spend on the project this week?**
+Around 5.5 hours this week. 
