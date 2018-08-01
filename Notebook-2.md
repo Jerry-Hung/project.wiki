@@ -2,29 +2,21 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critique you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+In regards to Zeng's comment about the GUI last week, I have thought over it and as currently, the program display is solely on the console, I will try to implement a better GUI if time permits. Also, regarding the 3:00 pm and 15:00. I have successfully implemented both of the features, allowing the user to use both formats. The readme file....I haven't worked on it yet. 
 
 ## Description
 
-**TODO:** Fill in this part with a description of the work you did this week:
-tasks you did, important design decisions you made, changes to previous
-decisions, questions that you discovered while working, a feature you finished,
-etc. Include images (e.g., a sketch of the design or a screenshot of a running
-program), links to code in your GitHub repo, and any other resources that you
-think will help clearly convey your design process.
+This week, I continued to work on the repeat, and I a=have gotten the syntax down to 3 types: Repeat: (event name/description) daily/weekly/monthly for now. I will implement more functions like intervals, and weekdays and so on. 
 
 ## Questions for you to answer
 
-**What is the most important issue for your project? For example, what design decision do
-you need to make, or what implementation issue are you trying to solve?**
+Currently, still working on the repeat as it is a lot of things to parse and considering all the details, it should take another week or so. 
 
 **What questions do you have for your critique partner? What feedback can they
 give you that would help you the most?**
 
+One question I have is that if you want to set up a recurring event, how would you describe the recurrence? Like event A repeats daily, or like Every other day. Any sort of suggestion is valued. 
+
 **How much time did you spend on the project this week?**
+
+around 5 hours on the code and half an hour searching for info. 
