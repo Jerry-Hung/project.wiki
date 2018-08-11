@@ -2,29 +2,24 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critique you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+Last week, I asked Zeng about some suggestions on the format. His inputs were helpful and allowed me to receive more data on how the code should look like and how to make it more user friendly. 
 
 ## Description
 
-**TODO:** Fill in this part with a description of the work you did this week:
-tasks you did, important design decisions you made, changes to previous
-decisions, questions that you discovered while working, a feature you finished,
-etc. Include images (e.g., a sketch of the design or a screenshot of a running
-program), links to code in your GitHub repo, and any other resources that you
-think will help clearly convey your design process.
+This week I continued working on the repeat function, or more specifically the interval aspect of it. I have ran into a problem with the repeat being inputted multiple times, but it should be fine considering that the repeats do not interfere with one another. 
 
 ## Questions for you to answer
+
 
 **What is the most important issue for your project? For example, what design decision do
 you need to make, or what implementation issue are you trying to solve?**
 
+Currently, I am still trying to perfect the interval function, otherwise, I will need to brainstorm more on what I could add to the program, maybe better interface, but I am not sure I will have enough time. 
+
 **What questions do you have for your critique partner? What feedback can they
 give you that would help you the most?**
 
+Do you think having an annual repeat and having intervals like repeat every 4 days or something like that is helpful? 
+
 **How much time did you spend on the project this week?**
+Around 7 hours on the code, searching, and trying to debug the thing. The debugging took a while every time. 
