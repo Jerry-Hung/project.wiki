@@ -1,4 +1,4 @@
-Describe what you've done to evaluate your design. Have you tried it out on potential users? If so, what did you ask the users to do?
+*Describe what you've done to evaluate your design. Have you tried it out on potential users? If so, what did you ask the users to do?*
 
 I have asked around. I asked my friends, students who are the intended users. I got their feedback and continued to work on the project. I asked them for ideas they liked, what they don't like, and also the formats.  
 
